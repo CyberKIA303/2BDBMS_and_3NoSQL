@@ -1,0 +1,18 @@
+# type this on terminal:
+
+ python -m venv venv   
+
+ # then activate it with this:
+
+ venv\Scripts\activate 
+
+ # install requirements witth this:
+
+ pip install -r requirements.txt
+
+ # run server using this:
+
+ uvicorn manage:app --host 0.0.0.0 --port 8000
+
+ # you can change the port number whenever you like.
+ # you can open the portal at localhost:<port>/doc
